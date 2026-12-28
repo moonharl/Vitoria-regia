@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Vitória Régia — página institucional.">
+<title>Vitória Régia | Página inicial</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="site">
+<header>
+  <div class="top">
+    <a class="brand" href="#inicio" aria-label="Vitória Régia — início"><span class="mark" aria-hidden="true"><i></i><b></b></span><span>VITÓRIA<span class="brand-accent">RÉGIA</span></span></a>
+    <div class="utility"><a href="#mapa">Mapa do site</a> &nbsp;|&nbsp; <a href="#contato">Fale conosco</a><br><span>Bem-vindo à nossa página na Internet.</span></div>
+  </div>
+  <nav aria-label="Menu principal" class="tabs">
+    <a href="#inicio" data-page="inicio">Página inicial</a>
+    <a href="#empresa" data-page="empresa">A empresa</a>
+    <a href="#projetos" data-page="projetos">Projetos</a>
+    <a href="#noticias" data-page="noticias">Notícias</a>
+    <a href="#contato" data-page="contato">Contato</a>
+  </nav>
+  <div class="subnav"><span id="breadcrumb">Você está em: Página inicial</span><span>Brasil • Português</span></div>
+</header>
+<main>
+<section id="home" data-view="inicio">
+  <div class="feature">
+    <div class="feature-copy">
+      <div class="wordmark">Vitória Régia<span>.</span></div>
+      <h1>O futuro nasce<br>de novas ideias.</h1>
+      <p>Conheça a Vitória Régia e descubra nossos projetos.</p>
+      <a class="more" href="#empresa">Conheça a empresa <span>›</span></a>
+    </div>
+    <img class="hero" src="assets/vitoria-regia.webp" alt="Folha de vitória-régia e flor branca" width="480" height="320">
+  </div>
+  <div class="newsbar"><strong>EM DESTAQUE</strong><a href="#noticias">Bem-vindo ao site institucional da Vitória Régia.</a><span>›</span></div>
+  <div class="promos">
+    <article><div class="promo-icon company"><div class="building"><i></i><i></i><i></i><i></i><i></i><i></i></div></div><h2>Nossa empresa</h2><p>Uma apresentação da Vitória Régia.</p><a href="#empresa">Saiba mais »</a></article>
+    <article><div class="promo-icon projects"><div class="disc"><i></i></div><div class="paper"><i></i><i></i><i></i></div></div><h2>Projetos</h2><p>Conheça as iniciativas e acompanhe seus novos capítulos.</p><a href="#projetos">Veja os projetos »</a></article>
+    <article><div class="promo-icon news"><div class="newspaper"><strong>NOTÍCIAS</strong><i></i><i></i><i></i><i></i></div></div><h2>Imprensa</h2><p>Informações e comunicados da empresa.</p><a href="#noticias">Confira as notícias »</a></article>
+  </div>
+</section>
+<section class="inside" data-view="empresa" hidden><h1>A empresa</h1><div class="rule"></div><p>Bem-vindo à apresentação institucional da Vitória Régia.</p><p>Este espaço será dedicado à nossa história, identidade e atuação.</p><a href="#inicio">« Retornar à página inicial</a></section>
+<section class="inside" data-view="projetos" hidden><h1>Projetos</h1><div class="rule"></div><p>Conheça os projetos da Vitória Régia.</p><p>Novas informações estarão disponíveis nesta área.</p><a href="#inicio">« Retornar à página inicial</a></section>
+<section class="inside" data-view="noticias" hidden><h1>Notícias</h1><div class="rule"></div><h2>Vitória Régia na Internet</h2><p>Bem-vindo ao nosso site institucional. Acompanhe aqui os próximos comunicados e novidades.</p><a href="#inicio">« Retornar à página inicial</a></section>
+<section class="inside" data-view="contato" hidden><h1>Fale conosco</h1><div class="rule"></div><p>As informações de contato estarão disponíveis em breve.</p><a href="#inicio">« Retornar à página inicial</a></section>
+<section class="inside" data-view="mapa" hidden><h1>Mapa do site</h1><div class="rule"></div><ul><li><a href="#inicio">Página inicial</a></li><li><a href="#empresa">A empresa</a></li><li><a href="#projetos">Projetos</a></li><li><a href="#noticias">Notícias</a></li><li><a href="#contato">Contato</a></li></ul></section>
+<section class="inside" data-view="busca" hidden><h1>Busca no site</h1><div class="rule"></div><p id="result-summary"></p><ul id="results"></ul><a href="#inicio">« Retornar à página inicial</a></section>
+<div class="search-area"><form id="search-form" role="search"><label for="q">Busca no site:</label><input id="q" name="q" type="search" required><button type="submit">Pesquisar</button></form><a href="#mapa">Mapa do site</a></div>
+</main>
+<footer><div class="footer-main"><a href="#inicio">Página inicial</a> | <a href="#empresa">A empresa</a> | <a href="#noticias">Notícias</a> | <a href="#contato">Contato</a><p>Vitória Régia &nbsp;•&nbsp; Todos os direitos reservados.</p></div><div class="footer-line"></div></footer>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
